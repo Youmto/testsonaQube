@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true"
+         verbose="true">
+
+    <!-- Définition des suites de tests -->
+    <testsuites>
+        <testsuite name="App Test Suite">
+            <directory>C:\xampp\htdocs\corbielle\tests</directory>
+        </testsuite>
+    </testsuites>
+
+    <!-- Configuration de la couverture de code -->
+    <coverage processUncoveredFiles="false">
+        <include>
+            <!-- Dossier contenant ton code source à mesurer -->
+            <directory>C:\xampp\htdocs\corbielle\app</directory>
+        </include>
+        <report>
+            <!-- Rapport HTML -->
+            <html outputDirectory="C:\xampp\htdocs\corbielle\coverage\html"/>
+            <!-- Rapport texte -->
+            <text outputFile="C:\xampp\htdocs\corbielle\coverage\coverage.txt"/>
+            <!-- Rapport XML Clover (utile pour CI/CD) -->
+            <clover outputFile="C:\xampp\htdocs\corbielle\coverage\coverage.xml"/>
+        </report>
+    </coverage>
+
+</phpunit>

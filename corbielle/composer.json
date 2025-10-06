@@ -1,0 +1,20 @@
+{
+    "name": "corbielle/app",
+    "description": "Petite application de test pour PHPUnit",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Corbielle\\App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Youmto",
+            "email": "marion.youmto@2029.ucac-icam.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "*"
+    }
+}
